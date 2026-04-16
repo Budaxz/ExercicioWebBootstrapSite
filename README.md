@@ -33,7 +33,7 @@ Como se trata de um projeto front-end estático, não é necessária nenhuma ins
 
 1.  Clone este repositório:
     ```bash
-    git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+    git clone https://github.com/Budaxz/ExercicioWebBootstrapSite.git
     ```
 2.  Navegue até a pasta do projeto:
     ```bash
